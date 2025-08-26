@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>app44-uppercase-converter</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="title">app44-uppercase-converter</h1>
+      <p class="description">
+        入力欄に文字を入れて「大文字に変換」ボタンを押すと、下の結果欄に
+        <strong>すべて大文字</strong> で表示されます。<br />
+        入力が空の場合は ⚠️ エラー と表示されます。
+      </p>
+
+      <div class="card">
+        <label for="sourceInput" class="label">テキスト入力</label>
+        <input id="sourceInput" class="input" type="text" placeholder="ここに入力" />
+        <button id="upperBtn" class="btn" type="button">大文字に変換</button>
+      </div>
+
+      <div class="card">
+        <p id="status" class="status" aria-live="polite">⏳ 準備OK</p>
+        <p class="label">変換結果</p>
+        <div id="result" class="result" aria-live="polite"></div>
+      </div>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
